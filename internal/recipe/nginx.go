@@ -15,13 +15,13 @@ import (
 	"github.com/cloudfoundry/binary-builder/internal/stack"
 )
 
-// nginxGPGKeys are the 6 nginx signing keys used for tarball verification.
+// nginxGPGKeys are the nginx signing keys (https://nginx.org/en/pgp_keys.html) used for tarball verification.
 var nginxGPGKeys = []string{
-	"http://nginx.org/keys/maxim.key",
 	"http://nginx.org/keys/arut.key",
 	"https://nginx.org/keys/pluknet.key",
 	"http://nginx.org/keys/sb.key",
 	"http://nginx.org/keys/thresh.key",
+	"https://nginx.org/keys/sai.key",
 	"https://nginx.org/keys/nginx_signing.key",
 }
 
