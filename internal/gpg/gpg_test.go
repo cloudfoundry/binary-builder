@@ -14,7 +14,7 @@ func TestVerifySignature(t *testing.T) {
 	f := runner.NewFakeRunner()
 
 	keyURLs := []string{
-		"http://nginx.org/keys/maxim.key",
+		"https://nginx.org/keys/pluknet.key",
 		"http://nginx.org/keys/arut.key",
 	}
 
@@ -33,7 +33,7 @@ func TestVerifySignature(t *testing.T) {
 
 	// Key 0: download + import
 	assert.Equal(t, "wget", f.Calls[0].Name)
-	assert.Contains(t, f.Calls[0].Args[len(f.Calls[0].Args)-1], "maxim.key")
+	assert.Contains(t, f.Calls[0].Args[len(f.Calls[0].Args)-1], "pluknet.key")
 	assert.Equal(t, "gpg", f.Calls[1].Name)
 	assert.Equal(t, "--import", f.Calls[1].Args[0])
 
